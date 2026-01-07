@@ -1,0 +1,132 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u0413\u0440\u043E\u043C\\source\\repos\\WinFormsApp(ziya othet praktika)\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8A5B4297-FEEC-4B2B-A2EF-CDF76D63EF76}|WinFormsApp(ziya othet praktika)\\WinFormsApp(ziya othet praktika).csproj|c:\\users\\\u0433\u0440\u043E\u043C\\source\\repos\\winformsapp(ziya othet praktika)\\winformsapp(ziya othet praktika)\\forms\\mainforms.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A5B4297-FEEC-4B2B-A2EF-CDF76D63EF76}|WinFormsApp(ziya othet praktika)\\WinFormsApp(ziya othet praktika).csproj|solutionrelative:winformsapp(ziya othet praktika)\\forms\\mainforms.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A5B4297-FEEC-4B2B-A2EF-CDF76D63EF76}|WinFormsApp(ziya othet praktika)\\WinFormsApp(ziya othet praktika).csproj|c:\\users\\\u0433\u0440\u043E\u043C\\source\\repos\\winformsapp(ziya othet praktika)\\winformsapp(ziya othet praktika)\\forms\\mainforms.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A5B4297-FEEC-4B2B-A2EF-CDF76D63EF76}|WinFormsApp(ziya othet praktika)\\WinFormsApp(ziya othet praktika).csproj|solutionrelative:winformsapp(ziya othet praktika)\\forms\\mainforms.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A5B4297-FEEC-4B2B-A2EF-CDF76D63EF76}|WinFormsApp(ziya othet praktika)\\WinFormsApp(ziya othet praktika).csproj|c:\\users\\\u0433\u0440\u043E\u043C\\source\\repos\\winformsapp(ziya othet praktika)\\winformsapp(ziya othet praktika)\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A5B4297-FEEC-4B2B-A2EF-CDF76D63EF76}|WinFormsApp(ziya othet praktika)\\WinFormsApp(ziya othet praktika).csproj|solutionrelative:winformsapp(ziya othet praktika)\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A5B4297-FEEC-4B2B-A2EF-CDF76D63EF76}|WinFormsApp(ziya othet praktika)\\WinFormsApp(ziya othet praktika).csproj|C:\\Users\\\u0413\u0440\u043E\u043C\\source\\repos\\WinFormsApp(ziya othet praktika)\\winformsapp(ziya othet praktika)\\forms\\mainforms.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8A5B4297-FEEC-4B2B-A2EF-CDF76D63EF76}|WinFormsApp(ziya othet praktika)\\WinFormsApp(ziya othet praktika).csproj|solutionrelative:winformsapp(ziya othet praktika)\\forms\\mainforms.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A5B4297-FEEC-4B2B-A2EF-CDF76D63EF76}|WinFormsApp(ziya othet praktika)\\WinFormsApp(ziya othet praktika).csproj|c:\\users\\\u0433\u0440\u043E\u043C\\source\\repos\\winformsapp(ziya othet praktika)\\winformsapp(ziya othet praktika)\\models\\studentmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A5B4297-FEEC-4B2B-A2EF-CDF76D63EF76}|WinFormsApp(ziya othet praktika)\\WinFormsApp(ziya othet praktika).csproj|solutionrelative:winformsapp(ziya othet praktika)\\models\\studentmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A5B4297-FEEC-4B2B-A2EF-CDF76D63EF76}|WinFormsApp(ziya othet praktika)\\WinFormsApp(ziya othet praktika).csproj|c:\\users\\\u0433\u0440\u043E\u043C\\source\\repos\\winformsapp(ziya othet praktika)\\winformsapp(ziya othet praktika)\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A5B4297-FEEC-4B2B-A2EF-CDF76D63EF76}|WinFormsApp(ziya othet praktika)\\WinFormsApp(ziya othet praktika).csproj|solutionrelative:winformsapp(ziya othet praktika)\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A5B4297-FEEC-4B2B-A2EF-CDF76D63EF76}|WinFormsApp(ziya othet praktika)\\WinFormsApp(ziya othet praktika).csproj|c:\\users\\\u0433\u0440\u043E\u043C\\source\\repos\\winformsapp(ziya othet praktika)\\winformsapp(ziya othet praktika)\\winformsapp(ziya othet praktika).csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{8A5B4297-FEEC-4B2B-A2EF-CDF76D63EF76}|WinFormsApp(ziya othet praktika)\\WinFormsApp(ziya othet praktika).csproj|solutionrelative:winformsapp(ziya othet praktika)\\winformsapp(ziya othet praktika).csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainForms.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\\u0413\u0440\u043E\u043C\\source\\repos\\WinFormsApp(ziya othet praktika)\\WinFormsApp(ziya othet praktika)\\Forms\\MainForms.cs",
+              "RelativeDocumentMoniker": "WinFormsApp(ziya othet praktika)\\Forms\\MainForms.cs",
+              "ToolTip": "C:\\Users\\\u0413\u0440\u043E\u043C\\source\\repos\\WinFormsApp(ziya othet praktika)\\WinFormsApp(ziya othet praktika)\\Forms\\MainForms.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "WinFormsApp(ziya othet praktika)\\Forms\\MainForms.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T10:29:30.254Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainForms.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\\u0413\u0440\u043E\u043C\\source\\repos\\WinFormsApp(ziya othet praktika)\\WinFormsApp(ziya othet praktika)\\Forms\\MainForms.Designer.cs",
+              "RelativeDocumentMoniker": "WinFormsApp(ziya othet praktika)\\Forms\\MainForms.Designer.cs",
+              "ToolTip": "C:\\Users\\\u0413\u0440\u043E\u043C\\source\\repos\\WinFormsApp(ziya othet praktika)\\WinFormsApp(ziya othet praktika)\\Forms\\MainForms.Designer.cs",
+              "RelativeToolTip": "WinFormsApp(ziya othet praktika)\\Forms\\MainForms.Designer.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAADwv1wAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T19:15:28.91Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainForms.cs",
+              "DocumentMoniker": "C:\\Users\\\u0413\u0440\u043E\u043C\\source\\repos\\WinFormsApp(ziya othet praktika)\\WinFormsApp(ziya othet praktika)\\Forms\\MainForms.cs",
+              "RelativeDocumentMoniker": "WinFormsApp(ziya othet praktika)\\Forms\\MainForms.cs",
+              "ToolTip": "C:\\Users\\\u0413\u0440\u043E\u043C\\source\\repos\\WinFormsApp(ziya othet praktika)\\WinFormsApp(ziya othet praktika)\\Forms\\MainForms.cs",
+              "RelativeToolTip": "WinFormsApp(ziya othet praktika)\\Forms\\MainForms.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAWwGoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T19:12:19.791Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "StudentManager.cs",
+              "DocumentMoniker": "C:\\Users\\\u0413\u0440\u043E\u043C\\source\\repos\\WinFormsApp(ziya othet praktika)\\WinFormsApp(ziya othet praktika)\\Models\\StudentManager.cs",
+              "RelativeDocumentMoniker": "WinFormsApp(ziya othet praktika)\\Models\\StudentManager.cs",
+              "ToolTip": "C:\\Users\\\u0413\u0440\u043E\u043C\\source\\repos\\WinFormsApp(ziya othet praktika)\\WinFormsApp(ziya othet praktika)\\Models\\StudentManager.cs",
+              "RelativeToolTip": "WinFormsApp(ziya othet praktika)\\Models\\StudentManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T19:03:16.951Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\\u0413\u0440\u043E\u043C\\source\\repos\\WinFormsApp(ziya othet praktika)\\WinFormsApp(ziya othet praktika)\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "WinFormsApp(ziya othet praktika)\\Models\\Student.cs",
+              "ToolTip": "C:\\Users\\\u0413\u0440\u043E\u043C\\source\\repos\\WinFormsApp(ziya othet praktika)\\WinFormsApp(ziya othet praktika)\\Models\\Student.cs",
+              "RelativeToolTip": "WinFormsApp(ziya othet praktika)\\Models\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T19:02:56.702Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\\u0413\u0440\u043E\u043C\\source\\repos\\WinFormsApp(ziya othet praktika)\\WinFormsApp(ziya othet praktika)\\Program.cs",
+              "RelativeDocumentMoniker": "WinFormsApp(ziya othet praktika)\\Program.cs",
+              "ToolTip": "C:\\Users\\\u0413\u0440\u043E\u043C\\source\\repos\\WinFormsApp(ziya othet praktika)\\WinFormsApp(ziya othet praktika)\\Program.cs",
+              "RelativeToolTip": "WinFormsApp(ziya othet praktika)\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T19:00:49.408Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "WinFormsApp(ziya othet praktika).csproj",
+              "DocumentMoniker": "C:\\Users\\\u0413\u0440\u043E\u043C\\source\\repos\\WinFormsApp(ziya othet praktika)\\WinFormsApp(ziya othet praktika)\\WinFormsApp(ziya othet praktika).csproj",
+              "RelativeDocumentMoniker": "WinFormsApp(ziya othet praktika)\\WinFormsApp(ziya othet praktika).csproj",
+              "ToolTip": "C:\\Users\\\u0413\u0440\u043E\u043C\\source\\repos\\WinFormsApp(ziya othet praktika)\\WinFormsApp(ziya othet praktika)\\WinFormsApp(ziya othet praktika).csproj",
+              "RelativeToolTip": "WinFormsApp(ziya othet praktika)\\WinFormsApp(ziya othet praktika).csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-28T19:02:11.999Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
